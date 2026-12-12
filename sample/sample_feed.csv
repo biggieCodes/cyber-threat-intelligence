@@ -1,0 +1,6 @@
+value,source,confidence,tags,first_seen
+185.220.101.42,Internal Honeypot,85,"tor,malware",2026-12-10
+185.220.101.42,Abuse Feed,90,"tor,c2",2026-12-09
+malicious.example.com,Passive DNS,70,phishing,2026-12-11
+https://bad.example.com/login,Malware Sandbox,95,malware,2026-12-12
+44d88612fea8a8f36de82e1278abb02f,Malware Sandbox,88,malware,2026-12-12
