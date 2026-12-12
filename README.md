@@ -44,3 +44,19 @@ tests/test_cti_analyzer.py
 ## Limitations
 
 This project is a local analysis and learning tool. It does not provide live threat feed APIs, attribution claims, or production threat validation. Treat external feed data as untrusted and verify indicators before taking defensive action.
+
+## Contributors
+
+Thanks to these people for contributing to this project:
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/kandan200">
+        <img src="https://github.com/kandan200.png" width="100px;" alt="kandan200"/>
+        <br />
+        <sub><b>kandan200</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
